@@ -1,0 +1,40 @@
+# Dependências
+node_modules/
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Diretórios de build
+dist/
+build/
+
+# Diretórios de cache
+.cache/
+.next/
+out/
+coverage/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Testes
+jest-html-reporters-*
+
+# Outros arquivos temporários
+*.log
+*.tmp
+*.swp
+*.swo
